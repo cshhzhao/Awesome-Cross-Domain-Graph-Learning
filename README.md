@@ -1,5 +1,5 @@
 <h1 align="center"> Awesome-Cross-Domain-Graph-Learning</h2>
-<h5 align="center">A collection of AWESOME things about performing cross-domain learning on graphs. Our survey has been accepted by <i>IEEE Transactions on Knowledge and Data Engineering (TKDE)</i>! The preprint is available on <a href="https://arxiv.org/abs/2503.11086">arXiv</a> (for the latest version, please refer to the forthcoming IEEE published version).</h5>
+<h5 align="center">A collection of AWESOME things about performing cross-domain learning on graphs. Our survey has been accepted by <i>IEEE Transactions on Knowledge and Data Engineering (TKDE)</i>! The early access is available on <a href="https://doi.org/10.1109/TKDE.2026.3759816">IEEE Xplore</a> (for the official version, please refer to the forthcoming IEEE published version).</h5>
 
 <h5 align="center">
   
