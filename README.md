@@ -226,20 +226,20 @@ If you have come across relevant resources, feel free to open an issue or submit
 
 If you find this repo helpful to you, please feel free to cite these works:
 
-<!--
-[Survey Paper](https://arxiv.org/abs/2311.16534)
+[Survey Paper](https://ieeexplore.ieee.org/document/11821405)
 ```latex
-@article{sun2023graph,
-  title = {Graph Prompt Learning: A Comprehensive Survey and Beyond},
-  author = {Sun, Xiangguo and Zhang, Jiawen and Wu, Xixi and Cheng, Hong and Xiong, Yun and Li, Jia},
-  year = {2023},
-  journal = {arXiv:2311.16534},
-  eprint = {2311.16534},
-  archiveprefix = {arxiv}
-}
+@ARTICLE{CDGL-Survey,
+  author={Zhao, Haihong and Zhang, Zhongjian and Li, Zhixun and Zi, Chenyi and Chen, Aochuan and Shi, Chuan and Tsung, Fugee and Li, Jia and Yu, Jeffrey Xu},
+  journal={IEEE Transactions on Knowledge and Data Engineering}, 
+  title={A Survey of Cross-domain Graph Learning: Progress and Future Directions}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1-22},
+  keywords={Modeling;Training;Learning (artificial intelligence);Social networking (online);Conferences;Joining processes;Graph neural networks;Large language models;Educational institutions;Tuning;Graph Learning;Cross-domain;Structure;Feature;Structure-feature;Survey},
+  doi={10.1109/TKDE.2026.3759816}
+  }
 ```
--->
-
 Other Representative Works:
 
 🔥 **All in One** A Representative GNN Prompting Framework
