@@ -1,4 +1,4 @@
-<h1 align="center"> Awesome-Cross-Domain-Graph-Learning</h2>
+<h1 align="center"> Awesome-Cross-Domain-Graph-Learning</h1>
 <h5 align="center">A collection of AWESOME things about performing cross-domain learning on graphs. Our survey has been accepted by <i>IEEE Transactions on Knowledge and Data Engineering (TKDE)</i>! The early access is available on <a href="https://doi.org/10.1109/TKDE.2026.3759816">IEEE Xplore</a> (for the official version, please refer to the forthcoming IEEE published version).</h5>
 
 <h5 align="center">
@@ -103,9 +103,9 @@ Structure-oriented CDGL uses transferable **structural information** as the main
 - **Pre-training Graph Neural Network for Cross Domain Recommendation (PCRec)** — CogMI 2021. [[Paper](https://arxiv.org/abs/2111.08268)] [[Code](https://github.com/THUDM/GCC)]
 - **Non-IID Transfer Learning on Graphs (GRADE)** — AAAI 2023. [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/26231/26003)]
 - **Better with Less: A Data-Active Perspective on Pre-Training Graph Neural Networks (APT)** — NeurIPS 2023. [[Paper](https://arxiv.org/abs/2311.01038)] [[Code](https://github.com/galina0217/APT)]
-- **Federated Learning on Non-IID Graphs via Structural Knowledge Sharing (FedStar)** — AAAI 2023. [[Paper](https://arxiv.org/abs/2211.13009)][[Code](https://github.com/yuetan031/FedStar)]
+- **Federated Learning on Non-IID Graphs via Structural Knowledge Sharing (FedStar)** — AAAI 2023. [[Paper](https://arxiv.org/abs/2211.13009)] [[Code](https://github.com/yuetan031/FedStar)]
 - **Boosting Graph Foundation Model from Structural Perspective (BooG)** — arXiv 2024. [[Paper](https://arxiv.org/abs/2407.19941)]
-- **ProCom: A Few-shot Targeted Community Detection Algorithm** — KDD 2024. [[Paper](https://dl.acm.org/doi/abs/10.1145/3637528.3671749)]
+- **ProCom: A Few-shot Targeted Community Detection Algorithm** — KDD 2024. [[Paper](https://dl.acm.org/doi/10.1145/3637528.3671749)]
 - **RiemannGFM: Learning a Graph Foundation Model from Riemannian Geometry** — WWW 2025. [[Paper](https://arxiv.org/abs/2502.03251)] [[Code](https://github.com/RiemannGraph/RiemannGFM)]
 
 ### 2. Feature-oriented
@@ -137,7 +137,7 @@ Cross-space methods further handle incompatible feature dimensions and semantics
 ##### 2.2.2 Augmenting Representations
 
 - **Towards Cross-domain Few-shot Graph Anomaly Detection (CDFS-GAD)** — arXiv 2024. [[Paper](https://arxiv.org/abs/2410.08629)]
-- **Cross-Context Backdoor Attacks against Graph Prompt Learning (CrossBA)** — KDD 2024. [[Paper](ttps://dl.acm.org/doi/10.1145/3637528.3671956)][[Code](https://github.com/xtLyu/CrossBA)]
+- **Cross-Context Backdoor Attacks against Graph Prompt Learning (CrossBA)** — KDD 2024. [[Paper](https://dl.acm.org/doi/10.1145/3637528.3671956)] [[Code](https://github.com/xtLyu/CrossBA)]
 - **Zero-shot Generalist Graph Anomaly Detection with Unified Neighborhood Prompts (UNPrompt)** — IJCAI 2025. [[Paper](https://arxiv.org/abs/2410.14886)] [[Code](https://github.com/mala-lab/UNPrompt)]
 - **Uniform Graph Pre-training and Prompting for Transferable Recommendation (ProRec)** — ACM TOIS 2025.
 - **Graph Prompt Clustering (GPC)** — IEEE TPAMI 2025. [[Paper](https://ieeexplore.ieee.org/document/10935718)]
@@ -160,7 +160,7 @@ Sequential Mixture methods process structural and feature information in separat
 - **GraphLoRA: Structure-aware Contrastive Low-rank Adaptation for Cross-Graph Transfer Learning** — arXiv 2024. [[Paper](https://arxiv.org/abs/2409.16670)]
 - **SAMGPT: Text-free Graph Foundation Model for Multi-domain Pre-training and Cross-domain Adaptation** — WWW 2025. [[Paper](https://arxiv.org/abs/2502.05424)] [[Code](https://github.com/blue-soda/SAMGPT)]
 - **Multi-Domain Graph Foundation Models: Robust Knowledge Transfer via Topology Alignment (MDGFM)** — ICML 2025. [[Paper](https://arxiv.org/abs/2502.02017)]
-- **HyperTrans: Efficient Hypergraph-Driven Cross-Domain Pattern Transfer in Image Anomaly Detection** — IJCAI 2025. [[Paper](https://www.ijcai.org/proceedings/2025/267)][[Code](https://github.com/raRn0y/HyperTrans)]
+- **HyperTrans: Efficient Hypergraph-Driven Cross-Domain Pattern Transfer in Image Anomaly Detection** — IJCAI 2025. [[Paper](https://www.ijcai.org/proceedings/2025/267)] [[Code](https://github.com/raRn0y/HyperTrans)]
 - **MLDGG: Meta-Learning for Domain Generalization on Graphs** — KDD 2025. [[Paper](https://doi.org/10.1145/3690624.3709188)]
 
 #### 3.2 Unified Mixture
@@ -196,7 +196,7 @@ Graph-based Unified methods preserve the graph form and jointly encode structura
 - **One Model for One Graph: A New Perspective for Pretraining with Cross-domain Graphs (OMOG)** — arXiv 2024. [[Paper](https://arxiv.org/abs/2412.00315)]
 - **Enhancing Cross-domain Link Prediction via Evolution Process Modeling (CrossLink)** — WWW 2025. [[Paper](https://arxiv.org/abs/2402.02168)]
 - **Unified Graph Neural Networks Pre-training for Multi-domain Graphs (MDP-GNN)** — AAAI 2025. [[Paper](https://ojs.aaai.org/index.php/AAAI/article/view/33325)]
-- **UniGraph2: Learning a Unified Embedding Space to Bind Multimodal Graphs** — WWW 2025. [[Paper](https://dl.acm.org/doi/abs/10.1145/3696410.3714818)] [[Code](https://github.com/yf-he/UniGraph2)]
+- **UniGraph2: Learning a Unified Embedding Space to Bind Multimodal Graphs** — WWW 2025. [[Paper](https://dl.acm.org/doi/10.1145/3696410.3714818)] [[Code](https://github.com/yf-he/UniGraph2)]
 - **Towards Graph Foundation Models: Learning Generalities Across Graphs via Task-Trees (GIT)** — 2025. [[Paper](https://arxiv.org/abs/2412.16441)] [[Code](https://github.com/Zehong-Wang/GIT)]
 - **Bridging Source and Target Domains via Link Prediction for Unsupervised Domain Adaptation on Graphs (CMPGNN)** — WSDM 2025. [[Paper](https://doi.org/10.1145/3701551.3703519)]
 - **A Cross-domain Knowledge Tracing Model Based on Graph Optimal Transport (AEGOT-CDKT)** — World Wide Web 2025. [[Paper](https://link.springer.com/article/10.1007/s11280-024-01311-1)]
@@ -207,8 +207,9 @@ Graph-based Unified methods preserve the graph form and jointly encode structura
 Flatten-based Unified methods convert graph structures and features into token sequences or other language-compatible representations and use LLMs/VLMs as unified predictors.
 
 - **GIMLET: A Unified Graph-Text Model for Instruction-Based Molecule Zero-Shot Learning** — NeurIPS 2023. [[Paper](https://proceedings.neurips.cc/paper_files/paper/2023/hash/129033c7c08be683059559e8d6bfd460-Abstract-Conference.html)]
-- **GraphTranslator: Aligning Graph Model to Large Language Model for Open-Ended Tasks** — WWW 2024. [[Paper](https://dl.acm.org/doi/abs/10.1145/3589334.3645682)]
-- **GraphGPT: Graph Instruction Tuning for Large Language Models** — SIGIR 2024. [[Paper](https://dl.acm.org/doi/abs/10.1145/3626772.3657775)] [[Code](https://github.com/HKUDS/GraphGPT)]
+- **GraphTranslator: Aligning Graph Model to Large Language Model for Open-Ended Tasks** — WWW 2024. [[Paper](https://dl.acm.org/doi/10.1145/3589334.3645682)]
+- **GraphGPT: Graph Instruction Tuning for Large Language Models** — SIGIR 2024. [[Paper](https://dl.acm.org/doi/10.1145/3626772.3657775)] [[Code](https://github.com/HKUDS/GraphGPT)]
+- **LLaGA: Large Language and Graph Assistant** — ICML 2024. [[Paper](https://arxiv.org/abs/2402.08170)] [[Code](https://github.com/VITA-Group/LLaGA)]
 - **GITA: Graph to Visual and Textual Integration for Vision-Language Graph Reasoning** — NeurIPS 2024.
 - **InstructGraph: Boosting Large Language Models via Graph-Centric Instruction Tuning and Preference Alignment** — arXiv 2024. [[Paper](https://arxiv.org/abs/2402.08785)]
 - **LLMs as Zero-shot Graph Learners: Alignment of GNN Representations with LLM Token Embeddings (TEA-GLM)** — NeurIPS 2024.
@@ -216,6 +217,7 @@ Flatten-based Unified methods convert graph structures and features into token s
 - **GraphWiz: An Instruction-Following Language Model for Graph Computational Problems** — KDD 2024. [[Paper](https://dl.acm.org/doi/abs/10.1145/3637528.3672010)]
 - **GOFA: A Generative One-For-All Model for Joint Graph Language Modeling** — ICLR 2025. [[Paper](https://openreview.net/forum?id=mIjblC9hfm)] [[Code](https://github.com/JiaruiFeng/GOFA)]
 - **GraphCLIP: Enhancing Transferability in Graph Foundation Models for Text-Attributed Graphs** — WWW 2025. [[Paper](https://arxiv.org/abs/2410.10329)]
+- **Toward Graph-Tokenizing Large Language Models with Reconstructive Graph Instruction Tuning (RGLM)** — WWW 2026. [[Paper](https://arxiv.org/abs/2603.01385)] [[Code](https://github.com/zhongjian-zhang/RGLM)]
 
 ## Contributing
 👍 Contributions to this repository are welcome! 
